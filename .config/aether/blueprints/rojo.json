@@ -1,0 +1,46 @@
+{
+  "name": "rojo",
+  "palette": {
+    "colors": [
+      "#040209",
+      "#9a1818",
+      "#a7140c",
+      "#cb3c1a",
+      "#796e6d",
+      "#5a555d",
+      "#737373",
+      "#f6dde6",
+      "#636268",
+      "#940f00",
+      "#b31200",
+      "#ffa07e",
+      "#4e4746",
+      "#4e4746",
+      "#737373",
+      "#ffd8f1"
+    ],
+    "wallpaper": "/home/d1ll/Descargas/railway_track_with_red_sunset_background_hd_red_aesthetic.jpg",
+    "extendedColors": {
+      "accent": "#7c0d03",
+      "cursor": "#f6dde6",
+      "selection_background": "#f6dde6",
+      "selection_foreground": "#040209"
+    }
+  },
+  "adjustments": {
+    "blackPoint": 0,
+    "brightness": 0,
+    "contrast": 0,
+    "gamma": 1,
+    "highlights": 0,
+    "hueShift": 0,
+    "saturation": 0,
+    "shadows": 0,
+    "temperature": 0,
+    "tint": 0,
+    "vibrance": 0,
+    "whitePoint": 0
+  },
+  "settings": {},
+  "timestamp": 1778626809630
+}

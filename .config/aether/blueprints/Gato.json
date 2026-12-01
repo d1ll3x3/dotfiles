@@ -1,0 +1,46 @@
+{
+  "name": "Gato",
+  "palette": {
+    "colors": [
+      "#010309",
+      "#3a4fac",
+      "#00b091",
+      "#124f4e",
+      "#5ca3da",
+      "#73dac8",
+      "#00b2c9",
+      "#e9e5cf",
+      "#5f6368",
+      "#445ed5",
+      "#2fdab1",
+      "#00807f",
+      "#7ea4ff",
+      "#96ffef",
+      "#34daf8",
+      "#f5edb5"
+    ],
+    "wallpaper": "/home/d1ll/Descargas/1405994.png",
+    "extendedColors": {
+      "accent": "#2bbe9c",
+      "cursor": "#e9e5cf",
+      "selection_background": "#e9e5cf",
+      "selection_foreground": "#010309"
+    }
+  },
+  "adjustments": {
+    "blackPoint": 0,
+    "brightness": 0,
+    "contrast": 0,
+    "gamma": 1,
+    "highlights": 0,
+    "hueShift": 0,
+    "saturation": 0,
+    "shadows": 0,
+    "temperature": 0,
+    "tint": 0,
+    "vibrance": 0,
+    "whitePoint": 0
+  },
+  "settings": {},
+  "timestamp": 1778626306383
+}

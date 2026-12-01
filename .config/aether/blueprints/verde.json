@@ -1,0 +1,46 @@
+{
+  "name": "verde",
+  "palette": {
+    "colors": [
+      "#040209",
+      "#098146",
+      "#0fd774",
+      "#786f6d",
+      "#5ee940",
+      "#328062",
+      "#00df29",
+      "#f6dde6",
+      "#636268",
+      "#0b9c55",
+      "#0fd774",
+      "#c2bdbb",
+      "#78ed5f",
+      "#40a57e",
+      "#00b321",
+      "#ffd8f1"
+    ],
+    "wallpaper": "/home/d1ll/Descargas/cHkWium5-Coloriage-Pixel-Art-43.png",
+    "extendedColors": {
+      "accent": "#00df29",
+      "cursor": "#f6dde6",
+      "selection_background": "#f6dde6",
+      "selection_foreground": "#040209"
+    }
+  },
+  "adjustments": {
+    "blackPoint": 0,
+    "brightness": 0,
+    "contrast": 0,
+    "gamma": 1,
+    "highlights": 0,
+    "hueShift": 0,
+    "saturation": 0,
+    "shadows": 0,
+    "temperature": 0,
+    "tint": 0,
+    "vibrance": 0,
+    "whitePoint": 0
+  },
+  "settings": {},
+  "timestamp": 1778625954383
+}
