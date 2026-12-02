@@ -24,6 +24,13 @@ hl.monitor({
 	scale = 1.0,
 })
 
+-- Evitar que Hyprland active HDR automáticamente al poner apps o juegos en pantalla completa
+hl.config({
+	render = {
+		cm_auto_hdr = 0,
+	},
+})
+
 -- Configuración de la pantalla secundaria (HDMI-A-2)
 -- Incluye la rotación de 90 grados (transform = 1)
 -- y se posiciona a la derecha de la principal (2560x0)
