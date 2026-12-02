@@ -38,3 +38,6 @@ hl.bind("SUPER + SHIFT + ALT + X", hl.dsp.exec_cmd([[omarchy-launch-webapp "http
 -- hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("omarchy-capture-screenshot"))
 -- hl.bind("SUPER + H", hl.dsp.exec_cmd("voxtype record toggle"))
 -- hl.bind("SUPER + PERIOD", hl.dsp.exec_cmd("omarchy-launch-walker -m symbols"))
+
+-- Handy (dictado por voz): activar/parar grabación desde Hyprland (los atajos globales de Handy no funcionan bien en Wayland)
+hl.bind("CTRL + SPACE", hl.dsp.exec_cmd("/home/d1ll/Applications/Handy_0.10.2_amd64.AppImage --toggle-transcription"), { description = "Handy dictation" })

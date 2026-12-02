@@ -1,0 +1,4 @@
+#!/bin/sh
+# Lanzador de Opera GX (Flatpak) para que omarchy-launch-browser pueda usarlo
+[ "$1" = "--help" ] && exit 0
+exec flatpak run --command=opera-gx --file-forwarding com.opera.opera-gx @@u "$@" @@

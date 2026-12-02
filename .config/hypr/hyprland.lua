@@ -50,3 +50,11 @@ hl.window_rule({
   -- El juego pide ventana normal despues de abrirse; se ignora esa peticion.
   suppress_event = "fullscreen maximize",
 })
+
+-- Steam: la ventana principal en mosaico (Omarchy la flota por defecto).
+-- Los diálogos, la lista de amigos, etc. siguen flotando.
+hl.window_rule({
+  name = "steam-mosaico",
+  match = { class = "^steam$", title = "^Steam$" },
+  float = false,
+})
