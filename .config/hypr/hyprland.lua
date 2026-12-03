@@ -41,12 +41,13 @@ require("default.hypr.toggles")
 -- Add any other personal Hyprland configuration below.
 -- hl.window_rule({ match = { class = "qemu" }, workspace = "5" })
 
--- VIctory (juego): abrir en el monitor principal (DP-2) y a pantalla completa.
+-- VIctory (juego): abrir en el monitor principal (DP-2), a pantalla completa y sin bloqueo de pantalla.
 hl.window_rule({
   name = "victory-juego",
   match = { class = "^steam_proton$", initial_title = "^VIctory$" },
   monitor = "DP-2",
   fullscreen = true,
+  idle_inhibit = "fullscreen",
   -- El juego pide ventana normal despues de abrirse; se ignora esa peticion.
   suppress_event = "fullscreen maximize",
 })
