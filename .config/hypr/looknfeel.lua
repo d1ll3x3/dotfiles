@@ -48,3 +48,10 @@
 --     column_width = 0.97,
 --   },
 -- })
+
+-- Desactiva el cambio automatico a HDR al poner ventanas a pantalla completa.
+hl.config({
+  render = {
+    cm_auto_hdr = 0,
+  },
+})
