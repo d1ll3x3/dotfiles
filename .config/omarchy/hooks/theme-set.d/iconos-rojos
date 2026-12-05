@@ -1,0 +1,3 @@
+#!/bin/bash
+# Mantiene los iconos rojos al cambiar de tema
+gsettings set org.gnome.desktop.interface icon-theme Colorful-Dark-Red

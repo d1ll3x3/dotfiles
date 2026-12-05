@@ -55,3 +55,9 @@ hl.config({
     cm_auto_hdr = 0,
   },
 })
+
+-- Cursor Cyberpunk-Neon en rojo (copia en ~/.local/share/icons).
+hl.env("XCURSOR_THEME", "Cyberpunk-Neon-Red")
+hl.env("HYPRCURSOR_THEME", "Cyberpunk-Neon-Red")
+hl.env("XCURSOR_SIZE", "28")
+hl.env("HYPRCURSOR_SIZE", "28")
