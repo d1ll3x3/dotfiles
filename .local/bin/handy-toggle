@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+if pgrep -fi '[H]andy_0.10.2_amd64.AppImage' >/dev/null; then
+    exec /home/d1ll/Applications/Handy_0.10.2_amd64.AppImage --toggle-transcription
+fi
