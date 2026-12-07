@@ -8,6 +8,9 @@ package.path = home .. "/.config/?.lua;" .. (os.getenv("OMARCHY_PATH") or (home 
 
 local paths = require("default.hypr.paths")
 
+-- Carga el global `o` que usan los defaults de Omarchy (sin esto fallan los require siguientes).
+require("default.hypr.helpers")
+
 -- Use Omarchy defaults, but don't edit these directly.
 require("default.hypr.autostart")
 require("default.hypr.bindings.media")
