@@ -24,11 +24,11 @@ image/webp=imv.desktop
 image/bmp=imv.desktop
 image/tiff=imv.desktop
 application/pdf=org.gnome.Evince.desktop
-text/html=com.opera.opera-gx.desktop
-x-scheme-handler/http=com.opera.opera-gx.desktop
-x-scheme-handler/https=com.opera.opera-gx.desktop
-x-scheme-handler/about=com.opera.opera-gx.desktop
-x-scheme-handler/unknown=com.opera.opera-gx.desktop
+text/html=org.kde.falkon.desktop
+x-scheme-handler/http=org.kde.falkon.desktop
+x-scheme-handler/https=org.kde.falkon.desktop
+x-scheme-handler/about=org.kde.falkon.desktop
+x-scheme-handler/unknown=org.kde.falkon.desktop
 video/mp4=mpv.desktop
 video/x-msvideo=mpv.desktop
 video/x-matroska=mpv.desktop
@@ -46,6 +46,10 @@ video/x-theora+ogg=mpv.desktop
 application/ogg=mpv.desktop
 x-scheme-handler/mailto=HEY.desktop
 x-scheme-handler/claude-cli=claude-code-url-handler.desktop
+x-scheme-handler/antigravity=antigravity.desktop
+x-scheme-handler/dsh=deepseek-harness.desktop
 
 [Added Associations]
 application/x-shellscript=code-oss.desktop;
+x-scheme-handler/antigravity=antigravity.desktop;
+x-scheme-handler/dsh=deepseek-harness.desktop;
